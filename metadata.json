@@ -1,0 +1,6 @@
+{
+  "name": "Lumivo",
+  "description": "Estudio creativo con IA en español para generar y editar imágenes, y producir videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

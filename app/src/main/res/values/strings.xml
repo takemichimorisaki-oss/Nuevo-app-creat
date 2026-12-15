@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Lumivo</string>
+    <string name="studio_subtitle">Estudio creativo con IA</string>
+    <string name="nav_create_image">Crear imagen</string>
+    <string name="nav_edit_image">Editar imagen</string>
+    <string name="nav_create_video">Crear video</string>
+    <string name="nav_gallery">Galería</string>
+    <string name="open_google_flow">Abrir en Google Flow</string>
+    <string name="session_counter_format">Sesión: %1$d</string>
+    <string name="billing_notice">Los modelos de generación requieren proyecto Blaze de pago y pueden generar costos según tu consumo.</string>
+
+    <!-- Crear imagen -->
+    <string name="create_prompt_label">Describe tu imagen</string>
+    <string name="create_prompt_placeholder">Ej. Un astronauta descansando en una cafetería retrofuturista bajo lluvia de neón, fotografía cinematográfica...</string>
+    <string name="enhance_prompt">Mejorar prompt</string>
+    <string name="enhancing_prompt">Mejorando...</string>
+    <string name="surprise_me">Sorpréndeme</string>
+    <string name="aspect_ratio_title">Relación de aspecto</string>
+    <string name="content_type_title">Tipo de contenido</string>
+    <string name="camera_light_title">Cámara e iluminación</string>
+    <string name="references_title">Imágenes de referencia (%1$d/14)</string>
+    <string name="add_references">Añadir referencias</string>
+    <string name="remove_reference">Quitar imagen de referencia</string>
+    <string name="variants_title">Variantes a generar</string>
+    <string name="capabilities_title">Opciones avanzadas y capacidades</string>
+    <string name="transparent_bg_label">Fondo transparente (alfa)</string>
+    <string name="svg_output_label">Salida vectorial SVG editable</string>
+    <string name="capability_unavailable_hint">No disponible en el modelo actual (%1$s). Usa el editor para aislar o modificar fondos.</string>
+    <string name="generate_images_cta">Generar %1$d variante(s)</string>
+    <string name="generating_images_progress">Sintetizando variante %1$d de %2$d (30–60 s)...</string>
+    <string name="variant_badge">Variante %1$d</string>
+    <string name="send_to_editor">Editar</string>
+    <string name="save_to_device">Descargar</string>
+    <string name="save_to_gallery">Guardar</string>
+
+    <!-- Editar imagen -->
+    <string name="edit_empty_title">Sube una imagen para comenzar a editar</string>
+    <string name="edit_empty_subtitle">Usa el selector de fotos o envía cualquier variante desde Crear imagen.</string>
+    <string name="pick_image_cta">Elegir imagen</string>
+    <string name="change_image_cta">Cambiar imagen</string>
+    <string name="brush_select_mode">Selección táctil</string>
+    <string name="brush_clear">Limpiar selección</string>
+    <string name="brush_hint">Traza con el dedo sobre el objeto o zona que quieres editar.</string>
+    <string name="compare_before_after">Comparar</string>
+    <string name="undo_action">Deshacer</string>
+    <string name="redo_action">Rehacer</string>
+    <string name="quick_actions_title">Atajos de edición</string>
+    <string name="quick_remove_bg">Quitar fondo</string>
+    <string name="quick_change_bg">Cambiar fondo</string>
+    <string name="quick_translate_text">Editar / traducir letreros</string>
+    <string name="quick_anime_style">Estilo anime</string>
+    <string name="edit_chat_placeholder">Escribe una instrucción (ej. cambia el fondo a una playa al atardecer)...</string>
+    <string name="apply_edit_cta">Aplicar edición</string>
+    <string name="applying_edit_progress">Aplicando edición sobre la versión actual...</string>
+    <string name="send_to_video">Enviar a video</string>
+    <string name="before_label">Original</string>
+    <string name="after_label">Editada</string>
+
+    <!-- Próximas fases -->
+    <string name="phase_2_badge">Fase 2 — Galería persistente</string>
+    <string name="phase_2_desc">Aquí se guardarán tus imágenes, clips y proyectos con filtro, vista previa, reutilización de prompt y edición directa. Confirma cuando quieras avanzar a la Fase 2.</string>
+    <string name="phase_3_4_badge">Fases 3 y 4 — Video corto y largo (≥ 2:36)</string>
+    <string name="phase_3_4_desc">Motor configurado con Gemini Omni 1.2 Flash para video corto, guion automático por escenas, ficha de continuidad y ensamblado MP4 largo. Confirma cuando quieras avanzar tras validar la Fase 1.</string>
+    <string name="pending_video_queued">Imagen preparada para enviarse a Video en la Fase 3.</string>
+    <string name="pending_gallery_saved">Guardado en sesión (se integrará al almacenamiento persistente en Fase 2).</string>
+    <string name="download_success">Imagen guardada en Descargas / Imágenes.</string>
+    <string name="download_error">No se pudo guardar la imagen en el dispositivo.</string>
+</resources>
